@@ -1,0 +1,8 @@
+.venv/
+.git/
+__pycache__/
+*.pyc
+.DS_Store
+data/bike-sharing.zip
+data/day.csv
+
